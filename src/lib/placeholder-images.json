@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A person holding a smartphone, taking a picture of a new tractor in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1712532741727-6f7db9dccdd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGZhcm1lciUyMHRyYWN0b3J8ZW58MHx8fHwxNzU4OTk4NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy farmer tractor"
+    },
+    {
+      "id": "avatar-beneficiary-1",
+      "description": "Avatar for a beneficiary.",
+      "imageUrl": "https://images.unsplash.com/photo-1535643302794-19c3804b874b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg5MDE5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-beneficiary-2",
+      "description": "Avatar for another beneficiary.",
+      "imageUrl": "https://images.unsplash.com/photo-1606621711497-5c5c8cd22e2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBzbWlsZXxlbnwwfHx8fDE3NTg4NzMzMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smile"
+    },
+    {
+      "id": "avatar-officer-1",
+      "description": "Avatar for an officer.",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwZXJzb258ZW58MHx8fHwxNzU4OTI5MTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "submission-image-1",
+      "description": "A new tractor in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1640397745659-fb75b73d9224?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cmFjdG9yJTIwZmFybXxlbnwwfHx8fDE3NTg5MDE5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tractor farm"
+    },
+    {
+      "id": "submission-image-2",
+      "description": "A new sewing machine on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1630930678172-63343537a00a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZXdpbmclMjBtYWNoaW5lfGVufDB8fHx8MTc1ODkzNzc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sewing machine"
+    },
+    {
+      "id": "submission-image-3",
+      "description": "A storefront for a small shop.",
+      "imageUrl": "https://images.unsplash.com/photo-1613549276959-dfbb5199ff5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWFsbCUyMHNob3B8ZW58MHx8fHwxNzU4OTk4NDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "small shop"
+    },
+    {
+      "id": "submission-image-4",
+      "description": "A person using a laptop in a home office setup.",
+      "imageUrl": "https://images.unsplash.com/photo-1455894127589-22f75500213a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYXB0b3AlMjBkZXNrfGVufDB8fHx8MTc1ODkyODcyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop desk"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A placeholder image of a map showing a location pin.",
+      "imageUrl": "https://images.unsplash.com/photo-1553012781-b47b6751792c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXAlMjBsb2NhdGlvbnxlbnwwfHx8fDE3NTg5MTc4MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map location"
+    }
+  ]
 }
