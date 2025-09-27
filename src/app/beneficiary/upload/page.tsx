@@ -41,6 +41,7 @@ export default function UploadPage() {
     defaultValues: {
       loanId: "",
       assetDetails: "",
+      mediaFile: undefined,
     },
   });
 
@@ -129,7 +130,7 @@ export default function UploadPage() {
                   <FormField
                     control={form.control}
                     name="mediaFile"
-                    render={({ field: { onChange, ...fieldProps } }) => (
+                    render={({ field: { onChange, value, ...fieldProps } }) => (
                       <FormItem>
                         <FormLabel>Asset Media (Photo/Video)</FormLabel>
                         <FormControl>
